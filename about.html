@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Business Pro - Corporate Website</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <style>
+        /* Smooth Scrolling */
+        html {
+            scroll-behavior: smooth;
+        }
+        /* Custom Styles for Slider Transition */
+        .slider-container {
+            transition: transform 0.5s ease-in-out;
+        }
+    </style>
+</head>
+<body>
+    <header>
+            <nav class="bg-white shadow-md fixed w-full z-50 top-0">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <!-- Logo -->
+            <a href="#" class="text-2xl font-bold text-blue-600">Business<span class="text-gray-700">Pro</span></a>
+            
+            <!-- Desktop Menu -->
+            <div class="hidden md:flex space-x-8">
+                <a href="home.html" class="hover:text-blue-600 transition">Home</a>
+                <a href="about.html" class="hover:text-blue-600 transition">About</a>
+                <a href="services.html" class="hover:text-blue-600 transition">Services</a>
+                <a href="contact.html" class="hover:text-blue-600 transition">Contact</a>
+            </div>
+
+            <!-- Mobile Menu Button (Hamburger) -->
+            <button id="menu-btn" class="md:hidden text-gray-700 focus:outline-none">
+                <i class="fas fa-bars text-2xl"></i>
+            </button>
+        </div>
+    </nav>
+    </header>
+    <!-- ABOUT SECTION -->
+    <section id="about" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row items-center">
+                <div class="md:w-1/2 mb-8 md:mb-0">
+                    <img src="https://images.unsplash.com/photo-1556761175-5973dc0f32e7?ixlib=rb-1.2.1&auto=format&fit=crop&w=1000&q=80" alt="About Us" class="rounded-lg shadow-lg">
+                </div>
+                <div class="md:w-1/2 md:pl-12">
+                    <h2 class="text-3xl font-bold text-gray-800 mb-4">আমাদের সম্পর্কে (About Us)</h2>
+                    <p class="text-gray-600 mb-6 leading-relaxed">
+                        BusinessPro একটি শীর্ষস্থানীয় কর্পোরেট সলিউশন প্রদানকারী প্রতিষ্ঠান। আমরা দীর্ঘ ১০ বছর ধরে বিশ্বস্ততার সাথে সেবা প্রদান করে আসছি। আমাদের লক্ষ্য হলো প্রযুক্তির মাধ্যমে ব্যবসার মান উন্নয়ন করা।
+                    </p>
+                    <p class="text-gray-600 mb-6 leading-relaxed">
+                        আমরা ডিজিটাল মার্কেটিং, ওয়েব ডেভেলপমেন্ট এবং বিজনেস কনসালটেন্সি সেবা প্রদান করি। আমাদের দক্ষ টিম সর্বদা আপনার পাশে আছে।
+                    </p>
+                    <a href="#contact" class="bg-blue-600 text-white px-6 py-3 rounded hover:bg-blue-700 transition">Learn More</a>
+                </div>
+            </div>
+        </div>
+    </section>
+</body>
+</html>
